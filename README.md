@@ -34,13 +34,6 @@ fresh.
 | Esc                | close list / stop the answer |
 | Ctrl+C             | quit                         |
 
-In history, Enter reuses a question, `c` copies the answer and `d` deletes it
-(no undo).
-
-<div align="center">
-<img src="docs/history.png" alt="An older Python answer opened from history" width="850">
-</div>
-
 The chosen model and last 200 questions and answers, including anything you
 paste, are saved in `~/.config/filemon/state.json`. Delete it to forget.
 
